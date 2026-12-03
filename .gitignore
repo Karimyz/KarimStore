@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Local application data — do not publish real business records
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+store.db
+stock.json
+receipts/
+
+# Build output
+build/
+dist/
+*.exe
+
+# Editors / operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
