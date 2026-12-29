@@ -59,25 +59,25 @@ KarimStore keeps products, stock, sales, returns and shift totals in one local S
 2. Open Command Prompt in the project folder.
 3. Install the required packages:
 
- \`\`\`bash
+ ```bash
  py -m pip install -r requirements.txt
- \`\`\`
+ ```
 
 4. Start the graphical application:
 
- \`\`\`bash
+ ```bash
  py store_gui.py
- \`\`\`
+ ```
 
 Tkinter is included with most standard Windows Python installations. If your Python installation does not include Tkinter, install a Python distribution that includes the Tcl/Tk components.
 
 ## Build a Windows executable
 
-Run \`build_app.bat\` from the project folder. The script installs the listed requirements and builds \`dist/KarimStore.exe\` using PyInstaller.
+Run `build_app.bat` from the project folder. The script installs the listed requirements and builds `dist/KarimStore.exe` using PyInstaller.
 
 ## Local database and privacy
 
-The application stores its SQLite database locally under the current Windows user's \`%LOCALAPPDATA%\KarimStore\` folder. The database is created/managed by the application. **Do not commit your live \`store.db\`, customer information, sales history, or other business records to a public GitHub repository.** The repository \`.gitignore\` excludes local database and generated files.
+The application stores its SQLite database locally under the current Windows user's `%LOCALAPPDATA%\KarimStore` folder. The database is created/managed by the application. **Do not commit your live `store.db`, customer information, sales history, or other business records to a public GitHub repository.** The repository `.gitignore` excludes local database and generated files.
 
 ## Current scope and possible future work
 
@@ -87,11 +87,11 @@ The application stores its SQLite database locally under the current Windows use
 
 ## Project files
 
-- \`store_gui.py\` — Tkinter graphical application
-- \`python.py\` — shared application logic and SQLite data functions used by the GUI
-- \`requirements.txt\` — Python package requirements
-- \`build_app.bat\` — Windows executable build script
-- \`KarimStore.spec\` — PyInstaller build configuration
+- `store_gui.py` — Tkinter graphical application
+- `python.py` — shared application logic and SQLite data functions used by the GUI
+- `requirements.txt` — Python package requirements
+- `build_app.bat` — Windows executable build script
+- `KarimStore.spec` — PyInstaller build configuration
 
 ---
 
